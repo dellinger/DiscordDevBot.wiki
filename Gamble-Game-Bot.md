@@ -15,16 +15,28 @@
 4. Lowest roller than owes the highest roller the difference. 
 
 (multiple people than register)
+
 => !1
+
 => !1
+
 => !1
+
 <= Registration ends in 1 minute!
+
 <= Registration has ended. Now do ```!roll```
+
 => !roll
+
 <= Envin, rolled a 3482
+
 => !roll
+
 <= Joe, rolled a 10
+
 => !roll
+
 <= Bob, rolled a 4500
+
 <= Joe owes Bob 4490 gold.
       
